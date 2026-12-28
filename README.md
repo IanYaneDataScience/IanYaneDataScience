@@ -17,7 +17,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup>
   <tr>
-    <th colspan="4"><h3>DATA SCIENCE</h3></th>
+    <th colspan="4"><h4>DATA SCIENCE</h4></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -174,7 +174,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h3>MACHINE LEARNING ENGINEERING</h3></th>
+    <th colspan="4"><h5>MACHINE LEARNING ENGINEERING</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -242,7 +242,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h3>ARTIFICIAL INTELLIGENCE ENGINEERING</h3></th>
+    <th colspan="4"><h5>ARTIFICIAL INTELLIGENCE ENGINEERING</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -299,7 +299,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h3>DATA ENGINEERING</h3></th>
+    <th colspan="4"><h5>DATA ENGINEERING</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -344,7 +344,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h3>TRANSVERSAL AI-AUGMENTED CODING</h3></th>
+    <th colspan="4"><h5>TRANSVERSAL AI-AUGMENTED CODING</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
