@@ -163,16 +163,16 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
       <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white">
     </td>
   </tr>
-</table>
+<!-- </table> -->
 <!-- ### Data Science Core -->
 <!-- ### Machine Learning Engineering -->
-<table width="100%">
+<!-- <table width="100%">
   <colgroup>
     <col width="28%">
     <col width="24%">
     <col width="24%">
     <col width="24%">
-  </colgroup>
+  </colgroup> -->
   <tr>
     <th colspan="4"><h3>MACHINE LEARNING ENGINEERING</h3></th>
   </tr>
@@ -231,16 +231,16 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     </td>
     <td>-</td>
   </tr>
-</table>
+<!-- </table> -->
 <!-- ### Machine Learning Engineering -->
 <!-- ### Artificial Intelligence Engineering -->
-<table width="100%">
+<!-- <table width="100%">
   <colgroup>
     <col width="28%">
     <col width="24%">
     <col width="24%">
     <col width="24%">
-  </colgroup>
+  </colgroup> -->
   <tr>
     <th colspan="4"><h3>ARTIFICIAL INTELLIGENCE ENGINEERING</h3></th>
   </tr>
@@ -288,16 +288,16 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
     <td>-</td>
   </tr>
-</table>
+<!-- </table> -->
 <!-- ### Artificial Intelligence Engineering -->
 <!-- ### Data Engineering -->
-<table width="100%">
+<!-- <table width="100%">
   <colgroup>
     <col width="28%">
     <col width="24%">
     <col width="24%">
     <col width="24%">
-  </colgroup>
+  </colgroup> -->
   <tr>
     <th colspan="4"><h3>DATA ENGINEERING</h3></th>
   </tr>
@@ -333,16 +333,16 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
     <td>-</td>
   </tr>
-</table>
+<!-- </table> -->
 <!-- ### Data Engineering -->
 <!-- ### Transversal AI-Augmented Coding -->
-<table width="100%">
+<!-- <table width="100%">
   <colgroup>
     <col width="28%">
     <col width="24%">
     <col width="24%">
     <col width="24%">
-  </colgroup>
+  </colgroup> -->
   <tr>
     <th colspan="4"><h3>TRANSVERSAL AI-AUGMENTED CODING</h3></th>
   </tr>
@@ -369,7 +369,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
     <td>-</td>
   </tr>
-</table>
+<!-- </table> -->
 <!-- ### Transversal AI-Augmented Coding -->
 
 
