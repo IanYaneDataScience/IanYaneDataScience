@@ -26,11 +26,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   <tr>
     <td><strong>Lenguajes de programación</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+      <!-- <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"> -->
+      <!-- <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"> -->
       <img src="https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white">
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
     </td>
     <td>
       <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white">
@@ -41,12 +39,13 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>Análisis y manipulación de datos</strong></td>
-    <td>-</td>
+    <td>
+      <img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white">
+    </td>
     <td>-</td>
     <td>
       <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
       <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-      <img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white">
     </td>
   </tr>
   <tr>
@@ -58,14 +57,15 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     </td>
   </tr>
   <tr>
-    <td><strong>Bases de datos SQL y NoSQL</strong></td>
+    <td><strong>Bases de datos SQL y NoSQL analítico</strong></td>
     <td>-</td>
-    <td>-</td>
+    <td>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
+    </td>
     <td>
       <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white">
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
       <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
     </td>
   </tr>
   <tr>
@@ -114,6 +114,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td></td>
     <td>
       <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white">
+      <img src="https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=333333">
     </td>
     <td>-</td>
   </tr>
@@ -138,9 +139,11 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   <tr>
     <td><strong>Control de versiones</strong></td>
     <td>-</td>
-    <td>-</td>
     <td>
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+    </td>
+    <td>
+      -
     </td>
   </tr>
   <tr>
@@ -161,16 +164,6 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
       <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white">
     </td>
   </tr>
-<!-- </table> -->
-<!-- ### Data Science Core -->
-<!-- ### Machine Learning Engineering -->
-<!-- <table width="100%">
-  <colgroup>
-    <col width="28%">
-    <col width="24%">
-    <col width="24%">
-    <col width="24%">
-  </colgroup> -->
   <tr>
     <th colspan="4"><h4>Machine Learning Engineering</h4></th>
   </tr>
@@ -182,9 +175,11 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>Seguimiento de experimentos y modelos</strong></td>
-    <td>-</td>
     <td>
       <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white">
+    </td>
+    <td>
+      -
     </td>
     <td>-</td>
   </tr>
@@ -192,6 +187,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td><strong>Desarrollo de APIs</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
+      <img src="https://img.shields.io/badge/BentoML-000000?style=for-the-badge&logo=bentoml&logoColor=white">
     </td>
     <td>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
@@ -225,20 +221,10 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
       <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white">
     </td>
     <td>
-      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=333333">
+      <img src="https://img.shields.io/badge/Hugging_Face_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=333333">
     </td>
     <td>-</td>
   </tr>
-<!-- </table> -->
-<!-- ### Machine Learning Engineering -->
-<!-- ### Artificial Intelligence Engineering -->
-<!-- <table width="100%">
-  <colgroup>
-    <col width="28%">
-    <col width="24%">
-    <col width="24%">
-    <col width="24%">
-  </colgroup> -->
   <tr>
     <th colspan="4"><h4>Artificial Intelligence Engineering</h4></th>
   </tr>
@@ -267,13 +253,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
   </tr>
   <tr>
-    <td><strong>Retrieval-Augmented Generation (RAG)</strong></td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <td><strong>Monitoreo y observabilidad</strong></td>
+    <td><strong>Observabilidad, y trazabilidad y evaluación de aplicaciones de IA</strong></td>
     <td>
       <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
     </td>
@@ -281,21 +261,14 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
   </tr>
   <tr>
-    <td><strong>Evaluación y optimización de sistemas LLM</strong></td>
-    <td>-</td>
+    <td><strong>Optimización de sistemas LLM</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/DSPy-6B4FBB?style=for-the-badge">
+      <img src="https://img.shields.io/badge/Optuna-2596BE?style=for-the-badge&logo=optuna&logoColor=white">
+    </td>
     <td>-</td>
     <td>-</td>
   </tr>
-<!-- </table> -->
-<!-- ### Artificial Intelligence Engineering -->
-<!-- ### Data Engineering -->
-<!-- <table width="100%">
-  <colgroup>
-    <col width="28%">
-    <col width="24%">
-    <col width="24%">
-    <col width="24%">
-  </colgroup> -->
   <tr>
     <th colspan="4"><h4>Data Engineering</h4></th>
   </tr>
@@ -306,12 +279,13 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <th>Avanzado</th>
   </tr>
   <tr>
-    <td><strong>Orquestación de workflows</strong></td>
+    <td><strong>Orquestación de workflows para tratamiento de datos</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white">
+      <img src="https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white">
     </td>
     <td>
-      <img src="https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white">
+      -
     </td>
     <td>-</td>
   </tr>
@@ -331,16 +305,6 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
     <td>-</td>
   </tr>
-<!-- </table> -->
-<!-- ### Data Engineering -->
-<!-- ### Transversal AI-Augmented Coding -->
-<!-- <table width="100%">
-  <colgroup>
-    <col width="28%">
-    <col width="24%">
-    <col width="24%">
-    <col width="24%">
-  </colgroup> -->
   <tr>
     <th colspan="4"><h4>AI-Augmented Software Development</h4></th>
   </tr>
@@ -372,7 +336,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 
 > Aclaración sobre los niveles:
 > 
-> - **Básico:** Conocimientos introductorios o puntuales de la tecnología y sus principales escenarios de uso, adquiridos principalmente mediante instancias de aprendizaje, y aplicado en algún proyecto asociado al mismo.
+> - **Básico:** Conocimientos introductorios o puntuales de la tecnología y sus principales escenarios de uso en Data Science, adquiridos principalmente mediante instancias de aprendizaje, y aplicado en algún proyecto asociado al mismo.
 >
 > - **Intermedio:** Conocimientos amplio y sólidos de los principales conceptos y funcionalidades de la tecnología, complementados con formación y experiencia práctica en uno o varios proyectos end-to-end. Capacidad para profundizar rapidamente según necesidad y abordar aplicarla para resolver problemas de mayor complejidad.
 > 
