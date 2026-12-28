@@ -6,8 +6,6 @@ Si llegaste hasta aquí, probablemente compartamos cierto interés por el mundo 
 
 A continuación, encontrarás las principales tecnologías y herramientas con las que trabajo, organizadas según las distintas áreas y etapas que forman parte de mi actividad como **Data Scientist**/**Científico de datos**, junto con otras herramientas complementarias que contribuyen a mi trabajo. ¡Te invito a que las revises!:
 
----
-
 <!-- ### Data Science Core -->
 <table width="100%">
   <colgroup>
@@ -389,4 +387,4 @@ Estas herramientas y tecnologías forman parte de los seis proyectos más recien
 
 ---
 
-__Ultima actualizacion: 04/12/2026__
+__Ultima actualizacion: 28/12/2026__
