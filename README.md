@@ -110,7 +110,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td><strong>Procesamiento de lenguaje natural</strong></td>
     <td></td>
     <td>
-      ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+      <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white">
     </td>
     <td>-</td>
   </tr>
