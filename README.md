@@ -222,7 +222,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
       <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white">
     </td>
     <td>
-      [Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=333333)
+      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=333333">
     </td>
     <td>-</td>
   </tr>
