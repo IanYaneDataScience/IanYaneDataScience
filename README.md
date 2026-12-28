@@ -8,6 +8,14 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 
 ---
 
+> Aclaración sobre los niveles:
+> 
+> - **Básico:** Conocimientos introductorios o puntuales de la tecnología y sus principales escenarios de uso, adquiridos principalmente mediante instancias de aprendizaje, y aplicado en algún proyecto asociado al mismo.
+>
+> - **Intermedio:** Conocimientos amplio y sólidos de los principales conceptos y funcionalidades de la tecnología, complementados con formación y experiencia práctica en uno o varios proyectos end-to-end. Capacidad para profundizar rapidamente según necesidad y abordar aplicarla para resolver problemas de mayor complejidad.
+> 
+> - **Avanzado:** Conocimiento profundo y consolidado de la tecnología, respaldado por formación continua y experiencia práctica en distintos proyectos end-to-end. Capacidad para aplicarla de manera autónoma y abordar problemas de mayor complejidad.
+
 <!-- ### Data Science Core -->
 
 <table>
@@ -16,9 +24,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <th>Categoría</th>
-    <th>🟡 En desarrollo</th>
-    <th>🔵 Fundamentos</th>
-    <th>🟢 Buen dominio</th>
+    <th>Básico</th>
+    <th>Intermedio</th>
+    <th>Avanzado</th>
   </tr>
   <tr>
     <td><strong>Lenguajes de programación</strong></td>
@@ -149,9 +157,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <th>Categoría</th>
-    <th>🟡 En desarrollo</th>
-    <th>🔵 Fundamentos</th>
-    <th>🟢 Buen dominio</th>
+    <th>Básico</th>
+    <th>Intermedio</th>
+    <th>Avanzado</th>
   </tr>
   <tr>
     <td><strong>Seguimiento de experimentos y modelos</strong></td>
@@ -212,9 +220,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <th>Categoría</th>
-    <th>🟡 En desarrollo</th>
-    <th>🔵 Fundamentos</th>
-    <th>🟢 Buen dominio</th>
+    <th>Básico</th>
+    <th>Intermedio</th>
+    <th>Avanzado</th>
   </tr>
   <tr>
     <td><strong>APIs de LLMs</strong></td>
@@ -261,9 +269,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <th>Categoría</th>
-    <th>🟡 En desarrollo</th>
-    <th>🔵 Fundamentos</th>
-    <th>🟢 Buen dominio</th>
+    <th>Básico</th>
+    <th>Intermedio</th>
+    <th>Avanzado</th>
   </tr>
   <tr>
     <td><strong>Orquestación de workflows</strong></td>
@@ -303,9 +311,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <th>Categoría</th>
-    <th>🟡 En desarrollo</th>
-    <th>🔵 Fundamentos</th>
-    <th>🟢 Buen dominio</th>
+    <th>Básico</th>
+    <th>Intermedio</th>
+    <th>Avanzado</th>
   </tr>
   <tr>
     <td><strong>Asistentes de programación</strong></td>
