@@ -18,6 +18,12 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>
       <!-- ### Data Science Core -->
       <table width="100%">
+        <colgroup>
+          <col width="28%">
+          <col width="24%">
+          <col width="24%">
+          <col width="24%">
+        </colgroup>
         <tr>
           <th colspan="4"><h3>DATA SCIENCE</h3></th>
         </tr>
