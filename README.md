@@ -367,8 +367,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
     <td>-</td>
   </tr>
-</table> -->
+</table>
 <!-- ### Transversal AI-Augmented Coding -->
+
 > Aclaración sobre los niveles:
 > 
 > - **Básico:** Conocimientos introductorios o puntuales de la tecnología y sus principales escenarios de uso, adquiridos principalmente mediante instancias de aprendizaje, y aplicado en algún proyecto asociado al mismo.
