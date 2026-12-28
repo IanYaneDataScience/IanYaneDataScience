@@ -73,13 +73,13 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
       <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white">
     </td>
     <td>
-      ![seaborn](https://img.shields.io/badge/seaborn-444876?style=flat-square)
+      <img src="https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white">
     </td>
   </tr>
   <tr>
     <td><strong>Machine Learning</strong></td>
     <td>
-      ![mlxtend](https://img.shields.io/badge/mlxtend-2C3E50?style=flat-square)
+      <img src="https://img.shields.io/badge/mlxtend-3776AB?style=for-the-badge&logo=python&logoColor=white">
     </td>
     <td>-</td>
     <td>
@@ -118,10 +118,12 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   <tr>
     <td><strong>Sistemas de recomendación</strong></td>
     <td>
-      ![Surprise](https://img.shields.io/badge/Surprise-7B2D8B?style=flat-square)
+      <img src="https://img.shields.io/badge/Surprise-3776AB?style=for-the-badge&logo=python&logoColor=white">
     </td>
     <td>-</td>
-    <td>-</td>
+    <td>
+      ![From Scratch](https://img.shields.io/badge/From_Scratch-555555?style=for-the-badge)
+    </td>
   </tr>
   
   <tr>
@@ -200,7 +202,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     </td>
     <td>-</td>
     <td>
-      ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
+      <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white">
     </td>
   </tr>
   <tr>
@@ -217,9 +219,11 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
       <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
       <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
       <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white">
-      ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+      <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white">
     </td>
-    <td>-</td>
+    <td>
+      [Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=333333)
+    </td>
     <td>-</td>
   </tr>
 </table>
@@ -244,8 +248,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   <tr>
     <td><strong>APIs de LLMs</strong></td>
     <td>
-      ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-      ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+      <img src="https://img.shields.io/badge/OpenAI_API-000000?style=for-the-badge&logo=openai&logoColor=white">
+      <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white">
     </td>
     <td>-</td>
     <td>-</td>
@@ -253,8 +257,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   <tr>
     <td><strong>Workflows y agentes inteligentes</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
+      ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+      ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
     </td>
     <td>-</td>
     <td>-</td>
@@ -268,7 +272,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   <tr>
     <td><strong>Monitoreo y observabilidad</strong></td>
     <td>
-      ![LangSmith](https://img.shields.io/badge/LangSmith-7B61FF?style=flat-square)
+      <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
     </td>
     <td>-</td>
     <td>-</td>
@@ -339,15 +343,17 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>Entornos de desarrollo y asistidos por IA</strong></td>
-    <td>-</td>
+    <td>
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+    </td>
     <td>-</td>
     <td>-</td>
   </tr>
   <tr>
     <td><strong>Agentes de desarrollo autónomo</strong></td>
     <td>
-      ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-      ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white">
+      <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white">
     </td>
     <td>-</td>
     <td>-</td>
