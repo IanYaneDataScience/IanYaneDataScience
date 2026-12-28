@@ -12,7 +12,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 
 <table>
   <tr>
-    <th colspan="4">Data Science Core</th>
+    <th colspan="4"><h3>DATA SCIENCE</h3></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -169,7 +169,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 
 <table>
   <tr>
-    <th colspan="4">Machine Learning Engineering</th>
+    <th colspan="4"><h3>MACHINE LEARNING ENGINEERING</h3></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -237,7 +237,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 
 <table>
   <tr>
-    <th colspan="4">Artificial Intelligence Engineering</th>
+    <th colspan="4"><h3>ARTIFICIAL INTELLIGENCE ENGINEERING</h3></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -291,7 +291,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 
 <table>
   <tr>
-    <th colspan="4">Data Engineering</th>
+    <th colspan="4"><h3>DATA ENGINEERING</h3></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -333,7 +333,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 
 <table>
   <tr>
-    <th colspan="4">Transversal AI-Augmented Coding</th>
+    <th colspan="4"><h3>TRANSVERSAL AI-AUGMENTED CODING</h3></th>
   </tr>
   <tr>
     <th>Categoría</th>
