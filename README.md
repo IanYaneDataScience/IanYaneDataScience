@@ -102,7 +102,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td></td>
     <td>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
-      ![YOLO](https://img.shields.io/badge/YOLO-111111?style=flat-square)
+      <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white">
     </td>
     <td>-</td>
   </tr>
