@@ -174,7 +174,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h5>MACHINE LEARNING ENGINEERING</h5></th>
+    <th colspan="4"><h5>Machine Learning Engineering</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -242,7 +242,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h5>ARTIFICIAL INTELLIGENCE ENGINEERING</h5></th>
+    <th colspan="4"><h5>Artificial Intelligence Engineering</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -299,7 +299,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h5>DATA ENGINEERING</h5></th>
+    <th colspan="4"><h5>Data Engineering</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
@@ -344,7 +344,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <col width="24%">
   </colgroup> -->
   <tr>
-    <th colspan="4"><h5>TRANSVERSAL AI-AUGMENTED CODING</h5></th>
+    <th colspan="4"><h5>AI-Augmented Software Development</h5></th>
   </tr>
   <tr>
     <th>Categoría</th>
