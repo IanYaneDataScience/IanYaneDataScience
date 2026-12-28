@@ -122,7 +122,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     </td>
     <td>-</td>
     <td>
-      ![From Scratch](https://img.shields.io/badge/From_Scratch-555555?style=for-the-badge)
+      <img src="https://img.shields.io/badge/From_Scratch-555555?style=for-the-badge">
     </td>
   </tr>
   
@@ -257,8 +257,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   <tr>
     <td><strong>Workflows y agentes inteligentes</strong></td>
     <td>
-      ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-      ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white">
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
     </td>
     <td>-</td>
     <td>-</td>
