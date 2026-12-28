@@ -70,14 +70,17 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
     <td>
       <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white">
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white">
     </td>
     <td>
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white">
+      ![seaborn](https://img.shields.io/badge/seaborn-444876?style=flat-square)
     </td>
   </tr>
   <tr>
     <td><strong>Machine Learning</strong></td>
-    <td>-</td>
+    <td>
+      ![mlxtend](https://img.shields.io/badge/mlxtend-2C3E50?style=flat-square)
+    </td>
     <td>-</td>
     <td>
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
@@ -96,12 +99,31 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>Computer Vision</strong></td>
+    <td></td>
     <td>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
+      ![YOLO](https://img.shields.io/badge/YOLO-111111?style=flat-square)
+    </td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong>Procesamiento de lenguaje natural</strong></td>
+    <td></td>
+    <td>
+      ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+    </td>
+    <td>-</td>
+  </tr>
+
+  <tr>
+    <td><strong>Sistemas de recomendación</strong></td>
+    <td>
+      ![Surprise](https://img.shields.io/badge/Surprise-7B2D8B?style=flat-square)
     </td>
     <td>-</td>
     <td>-</td>
   </tr>
+  
   <tr>
     <td><strong>Scripting</strong></td>
     <td>-</td>
@@ -173,10 +195,12 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>Desarrollo de aplicaciones de ML</strong></td>
-    <td>-</td>
-    <td>-</td>
     <td>
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+    </td>
+    <td>-</td>
+    <td>
+      ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
     </td>
   </tr>
   <tr>
@@ -193,6 +217,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
       <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
       <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
       <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white">
+      ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
     </td>
     <td>-</td>
     <td>-</td>
@@ -218,7 +243,10 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>APIs de LLMs</strong></td>
-    <td>-</td>
+    <td>
+      ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+      ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+    </td>
     <td>-</td>
     <td>-</td>
   </tr>
@@ -239,7 +267,9 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>Monitoreo y observabilidad</strong></td>
-    <td>-</td>
+    <td>
+      ![LangSmith](https://img.shields.io/badge/LangSmith-7B61FF?style=flat-square)
+    </td>
     <td>-</td>
     <td>-</td>
   </tr>
@@ -315,10 +345,14 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td><strong>Agentes de desarrollo autónomo</strong></td>
-    <td>-</td>
+    <td>
+      ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+      ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+    </td>
     <td>-</td>
     <td>-</td>
   </tr>
+  
 </table>
 
 <!-- ### Transversal AI-Augmented Coding -->
