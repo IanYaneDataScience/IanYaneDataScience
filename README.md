@@ -308,25 +308,13 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <th>Avanzado</th>
   </tr>
   <tr>
-    <td><strong>Asistentes de programación</strong></td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <td><strong>IDE y editores con IA</strong></td>
+    <td><strong>Entornos de desarrollo y asistidos por IA</strong></td>
     <td>-</td>
     <td>-</td>
     <td>-</td>
   </tr>
   <tr>
     <td><strong>Agentes de desarrollo autónomo</strong></td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <td><strong>Generación y revisión de código</strong></td>
     <td>-</td>
     <td>-</td>
     <td>-</td>
