@@ -16,9 +16,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
   </tr>
   <tr>
     <td>
-
       <!-- ### Data Science Core -->
-      
       <table width="100%">
         <tr>
           <th colspan="4"><h3>DATA SCIENCE</h3></th>
@@ -123,7 +121,6 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
           </td>
           <td>-</td>
         </tr>
-      
         <tr>
           <td><strong>Sistemas de recomendación</strong></td>
           <td>
@@ -134,7 +131,6 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
             <img src="https://img.shields.io/badge/From_Scratch-555555?style=for-the-badge">
           </td>
         </tr>
-        
         <tr>
           <td><strong>Scripting</strong></td>
           <td>-</td>
@@ -170,12 +166,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
           </td>
         </tr>
       </table>
-      
       <!-- ### Data Science Core -->
-      
-      
       <!-- ### Machine Learning Engineering -->
-      
       <table width="100%">
         <tr>
           <th colspan="4"><h3>MACHINE LEARNING ENGINEERING</h3></th>
@@ -236,14 +228,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
           <td>-</td>
         </tr>
       </table>
-      
-      
       <!-- ### Machine Learning Engineering -->
-      
-      
       <!-- ### Artificial Intelligence Engineering -->
-      
-      
       <table width="100%">
         <tr>
           <th colspan="4"><h3>ARTIFICIAL INTELLIGENCE ENGINEERING</h3></th>
@@ -293,11 +279,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
           <td>-</td>
         </tr>
       </table>
-      
       <!-- ### Artificial Intelligence Engineering -->
-      
       <!-- ### Data Engineering -->
-      
       <table width="100%">
         <tr>
           <th colspan="4"><h3>DATA ENGINEERING</h3></th>
@@ -335,11 +318,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
           <td>-</td>
         </tr>
       </table>
-      
       <!-- ### Data Engineering -->
-      
       <!-- ### Transversal AI-Augmented Coding -->
-      
       <table width="100%">
         <tr>
           <th colspan="4"><h3>TRANSVERSAL AI-AUGMENTED CODING</h3></th>
@@ -367,11 +347,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
           <td>-</td>
           <td>-</td>
         </tr>
-        
       </table>
-
       <!-- ### Transversal AI-Augmented Coding -->
-
     </td>
   </tr>
 </table>
