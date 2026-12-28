@@ -369,7 +369,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     <td>-</td>
     <td>-</td>
   </tr>
-<!-- </table> -->
+</table> -->
 <!-- ### Transversal AI-Augmented Coding -->
 
 
