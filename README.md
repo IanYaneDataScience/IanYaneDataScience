@@ -2,7 +2,7 @@
 
 ¡Hola! Bienvenido/a a mi perfil.
 
-Si llegaste hasta aquí, probablemente compartamos cierto interés por el mundo de los datos y la tecnología. Si todavía no visitaste mi [perfil de LinkedIn](https://www.linkedin.com/in/iancristianyane/), te invito a hacerlo. Allí encontrarás, más allá de mi perfil técnico, información sobre mi trayectoria profesional, mis intereses y las soluciones que puedo aportar como **Data Scientist**/**Científico de datos** en ámbitos como los negocios, la investigación académica y la docencia.
+Si llegaste hasta aquí, probablemente compartamos cierto interés por el mundo de los datos y la tecnología. Si todavía no visitaste mi [perfil de LinkedIn](https://www.linkedin.com/in/iancristianyane/), te invito a hacerlo. Allí encontrarás, más allá de mi perfil técnico, información sobre mi trayectoria profesional, mis intereses y las soluciones que puedo aportar como **Data Scientist**/**Científico de datos** en ámbitos como los negocios y sectores operativos, así como en la docencia.
 
 A continuación, encontrarás las principales tecnologías y herramientas con las que trabajo, organizadas según las distintas áreas y etapas que forman parte de mi actividad como **Data Scientist**/**Científico de datos**, junto con otras herramientas complementarias que contribuyen a mi trabajo. ¡Te invito a que las revises!:
 
