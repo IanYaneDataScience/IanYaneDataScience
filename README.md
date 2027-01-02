@@ -69,7 +69,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     </td>
   </tr>
   <tr>
-    <td><strong>Visualización de datos</strong></td>
+    <td><strong>Graficos</strong></td>
     <td>-</td>
     <td>
       <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white">
@@ -77,6 +77,18 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
     </td>
     <td>
       <img src="https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Tableros graficos</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white">
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
+    </td>
+    <td>
+      -
     </td>
   </tr>
   <tr>
